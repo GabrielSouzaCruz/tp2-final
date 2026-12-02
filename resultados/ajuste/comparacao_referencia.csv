@@ -1,0 +1,6 @@
+item,referência,sistema,correto/erro
+passador (ID),11,11,sim
+recebedor (ID),4,4,sim
+quadro de saída,13,16,3
+quadro de recepção,37,37,0
+duração (s),0.96,0.84,-0.12
