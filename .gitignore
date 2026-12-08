@@ -1,0 +1,20 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Arquivo temporário do replay (gerar_replay grava *.tmp.mp4 antes de finalizar)
+*.tmp.mp4
+
+# Pacote compactado dos resultados (a pasta resultados/ já está no repositório)
+resultados.zip
+
+# Sistema operacional e editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
