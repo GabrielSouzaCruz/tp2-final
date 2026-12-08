@@ -8,14 +8,14 @@ Grupo: Gabriel Cruz, Alisson Henrique e Yasmin Dias
 2. Executar as células em ordem. A etapa 1 instala as dependências e a etapa 4 baixa os vídeos.
 3. Os resultados ficam em `resultados/` (replays MP4, figuras, `resultados.csv`, tabela de profundidade).
 
-Instalação local: `pip install -U ultralytics gdown "lap>=0.5.12"` (com Python gerenciado pelo uv: `uv pip install ...`) (Python 3.13.18).
+Instalação local: `pip install -U ultralytics gdown "lap>=0.5.12"` (com Python gerenciado pelo uv: `uv pip install ...`) (Python 3.13.14).
 
 ## Versões
 | Pacote | Versão |
 |---|---|
 | ultralytics | 8.4.224 |
-| torch | 2.15.0+cu132 |
-| opencv-python | 5.0.0 |
+| torch | 2.15.0+cpu |
+| opencv-python | 5.1.0 |
 
 ## Modelos (pesos)
 | Tarefa | Peso |
@@ -68,3 +68,8 @@ CONF_KPT = 0.5
 MASCARA_NO_REPLAY = False
 MASCARA_QUADROS_REPLAY = 12
 ```
+
+## Entregáveis
+- `resultados/avaliacao/replay_avaliacao.mp4` — replay anotado
+- `resultados/avaliacao/profundidade_*` e `tabela_profundidade.csv` — três mapas de profundidade + tabela
+- `resultados/resultados.csv` — clipe, id_passador, id_recebedor, quadro_saida, quadro_recepcao, duracao_segundos, resultado
